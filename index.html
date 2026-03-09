@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quote Card Generator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Cinzel:wght@400;600&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Quote Card</h1>
+    <p>Promise.all · picsum.photos · dummyjson.com</p>
+  </header>
+
+  <button id="btn">Generate</button>
+
+  <div class="spinner-wrap" id="spinner">
+    <div class="spinner"></div>
+    Fetching image &amp; quote…
+  </div>
+
+  <p class="status" id="status"></p>
+
+  <div class="card-wrap" id="card">
+    <img id="photo" alt="background photograph" src="https://picsum.photos/id/15/800/420" class="loaded" />
+    <div class="overlay">
+      <div class="quote-mark">"</div>
+      <p class="quote-text"   id="quote-text">The only way to do great work is to love what you do.</p>
+      <p class="quote-author" id="quote-author">— Steve Jobs</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
