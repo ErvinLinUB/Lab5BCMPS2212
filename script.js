@@ -24,12 +24,25 @@ var IMAGE_BASE = 'https://picsum.photos/id/';
 
 // ── DOM refs ───────────────────────────────────────────────────────────
 var btn         = document.getElementById('btn');
+if (!btn) throw new Error('Element #btn not found in the DOM');
+
 var spinner     = document.getElementById('spinner');
+if (!spinner) throw new Error('Element #spinner not found in the DOM');
+
 var statusEl    = document.getElementById('status');
+if (!statusEl) throw new Error('Element #status not found in the DOM');
+
 var card        = document.getElementById('card');
+if (!card) throw new Error('Element #card not found in the DOM');
+
 var photo       = document.getElementById('photo');
+if (!photo) throw new Error('Element #photo not found in the DOM');
+
 var quoteText   = document.getElementById('quote-text');
+if (!quoteText) throw new Error('Element #quote-text not found in the DOM');
+
 var quoteAuthor = document.getElementById('quote-author');
+if (!quoteAuthor) throw new Error('Element #quote-author not found in the DOM');
 
 // Show card immediately — placeholder content is already in the HTML
 card.style.display = 'block';
